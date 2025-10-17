@@ -1,1 +1,1 @@
-mallproject
+Mall Customers Clustering Analysis segments customers based on demographics, spending habits, and lifestyle. Using techniques like K-Means or Hierarchical Clustering, it helps identify high-value customers, optimize marketing strategies, personalize offers, improve engagement, and support strategic retail decisions.
